@@ -18,5 +18,6 @@ var searchData=
   ['spheretype_15',['SphereType',['../namespacenxopenkit_1_1core_1_1types.html#a08a4786d69d8dd5e69d520af431eeca6',1,'nxopenkit::core::types']]],
   ['stacklevel_16',['stacklevel',['../namespacenxopenkit.html#a47fe7141d19c7db24e23923c55e6bc24',1,'nxopenkit']]],
   ['start_5fangle_17',['start_angle',['../classnxopenkit_1_1features_1_1revolve__builder_1_1_revolve_builder.html#aad6bdd92312d8d6c7ed3c6e933ea3319',1,'nxopenkit::features::revolve_builder::RevolveBuilder']]],
-  ['start_5fdistance_18',['start_distance',['../classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder.html#a71af22b95b0d9dea0a531be68444beab',1,'nxopenkit::features::extrude_builder::ExtrudeBuilder']]]
+  ['start_5fdistance_18',['start_distance',['../classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder.html#a71af22b95b0d9dea0a531be68444beab',1,'nxopenkit::features::extrude_builder::ExtrudeBuilder']]],
+  ['started_19',['Getting Started',['../index.html#autotoc_md2',1,'']]]
 ];

@@ -25,6 +25,7 @@
 var NAVTREE =
 [
   [ "NXOpenKit", "index.html", [
+    [ "NXOpenKit API Reference", "index.html", "index" ],
     [ "Packages", "namespaces.html", [
       [ "Package List", "namespaces.html", "namespaces_dup" ],
       [ "Package Members", "namespacemembers.html", [
