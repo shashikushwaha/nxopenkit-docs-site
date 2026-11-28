@@ -1,5 +1,8 @@
 var namespacenxopenkit_1_1core =
 [
+    [ "_converters", "namespacenxopenkit_1_1core_1_1__converters.html", [
+      [ "to_nx_axis", "namespacenxopenkit_1_1core_1_1__converters.html#a3f33699fae0f88b80d7eba5edcb25d60", null ]
+    ] ],
     [ "_decorators", "namespacenxopenkit_1_1core_1_1__decorators.html", [
       [ "builder_operation", "namespacenxopenkit_1_1core_1_1__decorators.html#a2569b95ec540a490963e616660a7b689", null ]
     ] ],
@@ -8,9 +11,6 @@ var namespacenxopenkit_1_1core =
     [ "_session", "namespacenxopenkit_1_1core_1_1__session.html", "namespacenxopenkit_1_1core_1_1__session" ],
     [ "_validators", "namespacenxopenkit_1_1core_1_1__validators.html", "namespacenxopenkit_1_1core_1_1__validators" ],
     [ "body", "namespacenxopenkit_1_1core_1_1body.html", "namespacenxopenkit_1_1core_1_1body" ],
-    [ "converters", "namespacenxopenkit_1_1core_1_1converters.html", [
-      [ "to_nx_axis", "namespacenxopenkit_1_1core_1_1converters.html#a3f33699fae0f88b80d7eba5edcb25d60", null ]
-    ] ],
     [ "coordinate_system", "namespacenxopenkit_1_1core_1_1coordinate__system.html", "namespacenxopenkit_1_1core_1_1coordinate__system" ],
     [ "curve", "namespacenxopenkit_1_1core_1_1curve.html", "namespacenxopenkit_1_1core_1_1curve" ],
     [ "datum_axis", "namespacenxopenkit_1_1core_1_1datum__axis.html", "namespacenxopenkit_1_1core_1_1datum__axis" ],

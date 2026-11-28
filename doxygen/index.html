@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>NXOpenKit: Main Page</title>
+<title>NXOpenKit: NXOpenKit API Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -123,10 +123,28 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 </div>
 
-<div class="header">
-  <div class="headertitle"><div class="title">NXOpenKit Documentation</div></div>
+<div><div class="header">
+  <div class="headertitle"><div class="title">NXOpenKit API Reference </div></div>
 </div><!--header-->
 <div class="contents">
+<div class="textblock"><p><a class="anchor" id="md_mainpage"></a></p>
+<p>NXOpenKit provides a Python interface for automating Siemens NX. This reference documents the package's public classes, methods, and types.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+API Areas</h1>
+<ul>
+<li><b>Core</b>: Work with NX parts, geometry, objects, and measurements.</li>
+<li><b>Features</b>: Create and modify geometry with feature builders such as blocks, cylinders, extrusions, and revolutions.</li>
+<li><b>Maths</b>: Use NXOpenKit's 3D points, vectors, and matrices.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Getting Started</h1>
+<p>NXOpenKit requires a Siemens NX installation and an NX-compatible Python environment. A basic workflow starts by accessing the active work part:</p>
+<div class="fragment"><div class="line"><span class="keyword">from</span> nxopenkit <span class="keyword">import</span> Part</div>
+<div class="line"> </div>
+<div class="line">part = Part.work_part()</div>
+<div class="line">print(part.name)</div>
+</div><!-- fragment --><p>Use the navigation tree to browse the documented modules and their APIs. </p>
+</div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->
