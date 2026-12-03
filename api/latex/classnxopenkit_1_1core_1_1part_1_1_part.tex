@@ -2,7 +2,8 @@
 \hypertarget{classnxopenkit_1_1core_1_1part_1_1_part}{}\label{classnxopenkit_1_1core_1_1part_1_1_part}\index{nxopenkit.core.part.Part@{nxopenkit.core.part.Part}}
 
 
-Inheritance diagram for nxopenkit.\+core.\+part.\+Part:\nopagebreak
+Inheritance diagram for nxopenkit.\+core.\+part.\+Part:
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -11,7 +12,8 @@ Inheritance diagram for nxopenkit.\+core.\+part.\+Part:\nopagebreak
 \end{figure}
 
 
-Collaboration diagram for nxopenkit.\+core.\+part.\+Part:\nopagebreak
+Collaboration diagram for nxopenkit.\+core.\+part.\+Part:
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -54,7 +56,7 @@ NXOpen.\+UF.\+UFSession \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_
 \item 
 \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part}{Part}} \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part_a79c794302e0add4dd4e90ec782f4036a}{work\+\_\+part}} ()
 \item 
-\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part_adf3479ac9f7ce04b632deb5187d6e6df}{save}} ()
+\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part_a3950ece0fe72eaf8dbae3a7b2dd809d1}{save\+\_\+close}} ()
 \item 
 \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part}{Part}} \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part_acfeb236d3e50e40ccff9851c2cb18477}{open\+\_\+part}} (file\+Path)
 \item 
@@ -302,17 +304,6 @@ Args:
 Returns:
     Part: Wrapper for the opened part.
 \end{DoxyVerb}
- \Hypertarget{classnxopenkit_1_1core_1_1part_1_1_part_adf3479ac9f7ce04b632deb5187d6e6df}\index{nxopenkit.core.part.Part@{nxopenkit.core.part.Part}!save@{save}}
-\index{save@{save}!nxopenkit.core.part.Part@{nxopenkit.core.part.Part}}
-\doxysubsubsection{\texorpdfstring{save()}{save()}}
-{\footnotesize\ttfamily \label{classnxopenkit_1_1core_1_1part_1_1_part_adf3479ac9f7ce04b632deb5187d6e6df} 
-nxopenkit.\+core.\+part.\+Part.\+save (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
-
-\begin{DoxyVerb}Save the active work part.
-
-Returns:
-    None: The work part is saved.
-\end{DoxyVerb}
  \Hypertarget{classnxopenkit_1_1core_1_1part_1_1_part_adb54d9b97550368e84732fe414afdcd7}\index{nxopenkit.core.part.Part@{nxopenkit.core.part.Part}!save\_as@{save\_as}}
 \index{save\_as@{save\_as}!nxopenkit.core.part.Part@{nxopenkit.core.part.Part}}
 \doxysubsubsection{\texorpdfstring{save\_as()}{save\_as()}}
@@ -328,6 +319,17 @@ Args:
 
 Returns:
     None: The part is saved to the destination.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1core_1_1part_1_1_part_a3950ece0fe72eaf8dbae3a7b2dd809d1}\index{nxopenkit.core.part.Part@{nxopenkit.core.part.Part}!save\_close@{save\_close}}
+\index{save\_close@{save\_close}!nxopenkit.core.part.Part@{nxopenkit.core.part.Part}}
+\doxysubsubsection{\texorpdfstring{save\_close()}{save\_close()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1core_1_1part_1_1_part_a3950ece0fe72eaf8dbae3a7b2dd809d1} 
+nxopenkit.\+core.\+part.\+Part.\+save\+\_\+close (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\begin{DoxyVerb}Save and close the active work part.
+
+Returns:
+    None: The work part is saved and closed.
 \end{DoxyVerb}
  \Hypertarget{classnxopenkit_1_1core_1_1part_1_1_part_a2a10201a310a4447dc86abcd500c5132}\index{nxopenkit.core.part.Part@{nxopenkit.core.part.Part}!session@{session}}
 \index{session@{session}!nxopenkit.core.part.Part@{nxopenkit.core.part.Part}}

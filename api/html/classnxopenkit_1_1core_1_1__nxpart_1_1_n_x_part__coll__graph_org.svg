@@ -25,7 +25,7 @@
 <text xml:space="preserve" text-anchor="start" x="7.5" y="-182.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
 <text xml:space="preserve" text-anchor="start" x="21" y="-182.25" font-family="Helvetica,sans-Serif" font-size="10.00">create_by_plane_x_dir()</text>
 <text xml:space="preserve" text-anchor="start" x="7.5" y="-166.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
-<text xml:space="preserve" text-anchor="start" x="21" y="-166.25" font-family="Helvetica,sans-Serif" font-size="10.00">save()</text>
+<text xml:space="preserve" text-anchor="start" x="21" y="-166.25" font-family="Helvetica,sans-Serif" font-size="10.00">save_close()</text>
 <text xml:space="preserve" text-anchor="start" x="7.5" y="-150.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
 <text xml:space="preserve" text-anchor="start" x="21" y="-150.25" font-family="Helvetica,sans-Serif" font-size="10.00">open_part()</text>
 <text xml:space="preserve" text-anchor="start" x="7.5" y="-134.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>

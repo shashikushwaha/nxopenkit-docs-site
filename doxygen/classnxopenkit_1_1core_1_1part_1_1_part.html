@@ -157,7 +157,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a2a10201a310a4447dc86abcd500c5132" id="r_a2a10201a310a4447dc86abcd500c5132"><td class="memItemLeft">NXOpen.Session&#160;</td><td class="memItemRight"><a class="el" href="#a2a10201a310a4447dc86abcd500c5132">session</a> ()</td></tr>
 <tr class="memitem:a31b91a496078bb94f174524b2e243bdd" id="r_a31b91a496078bb94f174524b2e243bdd"><td class="memItemLeft">NXOpen.UF.UFSession&#160;</td><td class="memItemRight"><a class="el" href="#a31b91a496078bb94f174524b2e243bdd">uf_session</a> ()</td></tr>
 <tr class="memitem:a79c794302e0add4dd4e90ec782f4036a" id="r_a79c794302e0add4dd4e90ec782f4036a"><td class="memItemLeft"><a class="el" href="classnxopenkit_1_1core_1_1part_1_1_part.html">Part</a>&#160;</td><td class="memItemRight"><a class="el" href="#a79c794302e0add4dd4e90ec782f4036a">work_part</a> ()</td></tr>
-<tr class="memitem:adf3479ac9f7ce04b632deb5187d6e6df" id="r_adf3479ac9f7ce04b632deb5187d6e6df"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#adf3479ac9f7ce04b632deb5187d6e6df">save</a> ()</td></tr>
+<tr class="memitem:a3950ece0fe72eaf8dbae3a7b2dd809d1" id="r_a3950ece0fe72eaf8dbae3a7b2dd809d1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3950ece0fe72eaf8dbae3a7b2dd809d1">save_close</a> ()</td></tr>
 <tr class="memitem:acfeb236d3e50e40ccff9851c2cb18477" id="r_acfeb236d3e50e40ccff9851c2cb18477"><td class="memItemLeft"><a class="el" href="classnxopenkit_1_1core_1_1part_1_1_part.html">Part</a>&#160;</td><td class="memItemRight"><a class="el" href="#acfeb236d3e50e40ccff9851c2cb18477">open_part</a> (filePath)</td></tr>
 <tr class="memitem:adb54d9b97550368e84732fe414afdcd7" id="r_adb54d9b97550368e84732fe414afdcd7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#adb54d9b97550368e84732fe414afdcd7">save_as</a> (str file, Optional[bool] deleteExistingFile=True)</td></tr>
 <tr class="memitem:aa2737d6f4f49b524d734f281a9d9b20c" id="r_aa2737d6f4f49b524d734f281a9d9b20c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa2737d6f4f49b524d734f281a9d9b20c">close_all</a> ()</td></tr>
@@ -602,35 +602,6 @@ Returns:
 </pre> 
 </div>
 </div>
-<a id="adf3479ac9f7ce04b632deb5187d6e6df" name="adf3479ac9f7ce04b632deb5187d6e6df"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adf3479ac9f7ce04b632deb5187d6e6df">&#9670;&#160;</a></span>save()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">nxopenkit.core.part.Part.save </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<pre class="fragment">Save the active work part.
-
-Returns:
-    None: The work part is saved.
-</pre> 
-</div>
-</div>
 <a id="adb54d9b97550368e84732fe414afdcd7" name="adb54d9b97550368e84732fe414afdcd7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adb54d9b97550368e84732fe414afdcd7">&#9670;&#160;</a></span>save_as()</h2>
 
@@ -666,6 +637,35 @@ Args:
 
 Returns:
     None: The part is saved to the destination.
+</pre> 
+</div>
+</div>
+<a id="a3950ece0fe72eaf8dbae3a7b2dd809d1" name="a3950ece0fe72eaf8dbae3a7b2dd809d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3950ece0fe72eaf8dbae3a7b2dd809d1">&#9670;&#160;</a></span>save_close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">nxopenkit.core.part.Part.save_close </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">Save and close the active work part.
+
+Returns:
+    None: The work part is saved and closed.
 </pre> 
 </div>
 </div>

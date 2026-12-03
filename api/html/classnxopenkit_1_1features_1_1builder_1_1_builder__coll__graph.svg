@@ -161,7 +161,7 @@
 <text xml:space="preserve" text-anchor="start" x="126.38" y="-530.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
 <text xml:space="preserve" text-anchor="start" x="145.5" y="-530.25" font-family="Helvetica,sans-Serif" font-size="10.00">work_part()</text>
 <text xml:space="preserve" text-anchor="start" x="126.38" y="-514.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
-<text xml:space="preserve" text-anchor="start" x="145.5" y="-514.25" font-family="Helvetica,sans-Serif" font-size="10.00">save()</text>
+<text xml:space="preserve" text-anchor="start" x="145.5" y="-514.25" font-family="Helvetica,sans-Serif" font-size="10.00">save_close()</text>
 <text xml:space="preserve" text-anchor="start" x="126.38" y="-498.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
 <text xml:space="preserve" text-anchor="start" x="145.5" y="-498.25" font-family="Helvetica,sans-Serif" font-size="10.00">open_part()</text>
 <text xml:space="preserve" text-anchor="start" x="126.38" y="-482.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>

@@ -29,7 +29,7 @@
 <text xml:space="preserve" text-anchor="start" x="13.12" y="-134.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
 <text xml:space="preserve" text-anchor="start" x="32.25" y="-134.25" font-family="Helvetica,sans-Serif" font-size="10.00">work_part()</text>
 <text xml:space="preserve" text-anchor="start" x="13.12" y="-118.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
-<text xml:space="preserve" text-anchor="start" x="32.25" y="-118.25" font-family="Helvetica,sans-Serif" font-size="10.00">save()</text>
+<text xml:space="preserve" text-anchor="start" x="32.25" y="-118.25" font-family="Helvetica,sans-Serif" font-size="10.00">save_close()</text>
 <text xml:space="preserve" text-anchor="start" x="13.12" y="-102.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>
 <text xml:space="preserve" text-anchor="start" x="32.25" y="-102.25" font-family="Helvetica,sans-Serif" font-size="10.00">open_part()</text>
 <text xml:space="preserve" text-anchor="start" x="13.12" y="-86.25" font-family="Helvetica,sans-Serif" font-size="10.00">+</text>

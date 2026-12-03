@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['save_0',['save',['../classnxopenkit_1_1core_1_1__nxpart_1_1_n_x_part.html#a1bcbe680491ae308f31afb41809b3aba',1,'nxopenkit.core._nxpart.NXPart.save()'],['../classnxopenkit_1_1core_1_1part_1_1_part.html#adf3479ac9f7ce04b632deb5187d6e6df',1,'nxopenkit.core.part.Part.save()']]],
-  ['save_5fas_1',['save_as',['../classnxopenkit_1_1core_1_1__nxpart_1_1_n_x_part.html#ac8b6fdfd677f7a5851e3ede5559fee9b',1,'nxopenkit.core._nxpart.NXPart.save_as()'],['../classnxopenkit_1_1core_1_1part_1_1_part.html#adb54d9b97550368e84732fe414afdcd7',1,'nxopenkit.core.part.Part.save_as()']]],
+  ['save_5fas_0',['save_as',['../classnxopenkit_1_1core_1_1__nxpart_1_1_n_x_part.html#ac8b6fdfd677f7a5851e3ede5559fee9b',1,'nxopenkit.core._nxpart.NXPart.save_as()'],['../classnxopenkit_1_1core_1_1part_1_1_part.html#adb54d9b97550368e84732fe414afdcd7',1,'nxopenkit.core.part.Part.save_as()']]],
+  ['save_5fclose_1',['save_close',['../classnxopenkit_1_1core_1_1__nxpart_1_1_n_x_part.html#a4f9ac58f8a6c7a8e50aad65180eaff24',1,'nxopenkit.core._nxpart.NXPart.save_close()'],['../classnxopenkit_1_1core_1_1part_1_1_part.html#a3950ece0fe72eaf8dbae3a7b2dd809d1',1,'nxopenkit.core.part.Part.save_close()']]],
   ['scale_2',['scale',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#ac2fd184229d2908f3ec05d4737e72661',1,'nxopenkit::maths::point3d::Point3d']]],
   ['session_3',['session',['../classnxopenkit_1_1core_1_1__session_1_1_session.html#ad42a3ef0fba26741f98e9ea9201658bc',1,'nxopenkit.core._session.Session.session()'],['../classnxopenkit_1_1core_1_1part_1_1_part.html#a2a10201a310a4447dc86abcd500c5132',1,'nxopenkit.core.part.Part.session()']]],
   ['set_5fdisplay_5fcolor_4',['set_display_color',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#ac9a0dd8c48dcf9601dae626aa833bdc2',1,'nxopenkit::core::uf_manager::UFManager']]],
