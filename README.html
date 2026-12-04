@@ -3,7 +3,7 @@
   <head><meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="prev" title="Point Builder" href="Getting%20Started/point_builder.html" />
+<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="prev" title="Point Feature" href="Getting%20Started/point_feature.html" />
         <link rel="canonical" href="https://shashikushwaha.github.io/nxopenkit-docs-site/README.html" />
 
     <!-- Generated with Sphinx 7.1.2 and Furo 2024.08.06 -->
@@ -214,15 +214,15 @@
 <li class="toctree-l1"><a class="reference internal" href="Getting%20Started/quickstart.html">Quick Start</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Getting%20Started/working_with_parts.html">Working with Parts</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Getting%20Started/creating_geometry.html">Creating Geometry</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/feature_builders_overview.html">Feature Builders Overview</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/block_builder.html">Block Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/cylinder_builder.html">Cylinder Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/sphere_builder.html">Sphere Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/extrude_builder.html">Extrude Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/revolve_builder.html">Revolve Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/boolean_builder.html">Boolean Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/datum_builder.html">Datum Builders</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/point_builder.html">Point Builder</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/feature_overview.html">Feature Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/block_feature.html">Block Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/cylinder_feature.html">Cylinder Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/sphere_feature.html">Sphere Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/extrude_feature.html">Extrude Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/revolve_feature.html">Revolve Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/boolean_feature.html">Boolean Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/datum_features.html">Datum Features</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Getting%20Started/point_feature.html">Point Feature</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Project Information</span></p>
 <ul class="current">
@@ -273,26 +273,26 @@
 <p>This repository contains documentation for NXOpenKit.</p>
 <p>The NXOpenKit source code is maintained separately and is not included in this repository.</p>
 <p><strong>A Python toolkit for working with Siemens NX through the NX Open API.</strong></p>
-<p>NXOpenKit provides lightweight Python wrappers for common NX objects and feature-builder workflows. It does not replace NX Open or Siemens NX; instead, it makes tasks such as querying parts and creating geometry easier to read and reuse.</p>
+<p>NXOpenKit provides lightweight Python wrappers for common NX objects and feature workflows. It does not replace NX Open or Siemens NX; instead, it makes tasks such as querying parts and creating geometry easier to read and reuse.</p>
 <section id="highlights">
 <h2>Highlights<a class="headerlink" href="#highlights" title="Permalink to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Python wrapper objects for parts, bodies, faces, edges, points, curves, and datum geometry</p></li>
-<li><p>Simplified block, cylinder, sphere, extrude, revolve, Boolean, datum, and point builders</p></li>
-<li><p>Fluent feature-builder configuration and <code class="docutils literal notranslate"><span class="pre">commit_feature()</span></code> workflows</p></li>
+<li><p>Feature classes for block, cylinder, sphere, extrude, revolve, Boolean, datum, and point geometry</p></li>
+<li><p>Fluent feature configuration and <code class="docutils literal notranslate"><span class="pre">commit_feature()</span></code> workflows</p></li>
 <li><p>Direct access to native NXOpen objects through <code class="docutils literal notranslate"><span class="pre">to_nx</span></code></p></li>
-<li><p>Direct access to the underlying feature builder through <code class="docutils literal notranslate"><span class="pre">nx_builder</span></code></p></li>
+<li><p>Direct access to the underlying NXOpen builder through <code class="docutils literal notranslate"><span class="pre">nx_builder</span></code></p></li>
 <li><p>Support for interactive NX scripting and standalone batch processing</p></li>
 </ul>
 </section>
 <section id="why-nxopenkit">
 <h2>Why NXOpenKit?<a class="headerlink" href="#why-nxopenkit" title="Permalink to this heading">¶</a></h2>
-<p>NX Open may require several low-level setup steps for basic modeling operations. NXOpenKit keeps the NX workflow familiar while reducing wrapper and builder boilerplate.</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">BlockBuilder</span><span class="p">,</span> <span class="n">Point</span>
+<p>NX Open may require several low-level setup steps for basic modeling operations. NXOpenKit keeps the NX workflow familiar while reducing repetitive setup.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">BlockFeature</span><span class="p">,</span> <span class="n">Point</span>
 
 <span class="n">origin</span> <span class="o">=</span> <span class="n">Point</span><span class="o">.</span><span class="n">create_from_coordinates</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
 
-<span class="n">block_feature</span> <span class="o">=</span> <span class="n">BlockBuilder</span><span class="o">.</span><span class="n">create_by_origin_lengths</span><span class="p">(</span>
+<span class="n">block_feature</span> <span class="o">=</span> <span class="n">BlockFeature</span><span class="o">.</span><span class="n">create_by_origin_lengths</span><span class="p">(</span>
     <span class="n">origin</span><span class="p">,</span>
     <span class="n">xc_length</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
     <span class="n">yc_length</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span>
@@ -300,8 +300,8 @@
 <span class="p">)</span><span class="o">.</span><span class="n">commit_feature</span><span class="p">()</span>
 </pre></div>
 </div>
-<p>For advanced NX functionality, access the underlying builder or committed native object:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">block</span> <span class="o">=</span> <span class="n">BlockBuilder</span><span class="o">.</span><span class="n">create_by_origin_lengths</span><span class="p">(</span>
+<p>For advanced NX functionality, access the underlying NXOpen builder or committed native object:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">block</span> <span class="o">=</span> <span class="n">BlockFeature</span><span class="o">.</span><span class="n">create_by_origin_lengths</span><span class="p">(</span>
     <span class="n">origin</span><span class="p">,</span>
     <span class="n">xc_length</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
     <span class="n">yc_length</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span>
@@ -379,15 +379,15 @@
 <li><p><a class="reference internal" href="Getting%20Started/quickstart.html"><span class="std std-doc">Quick Start</span></a></p></li>
 <li><p><a class="reference internal" href="Getting%20Started/working_with_parts.html"><span class="std std-doc">Working with Parts</span></a></p></li>
 <li><p><a class="reference internal" href="Getting%20Started/creating_geometry.html"><span class="std std-doc">Creating Geometry</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/feature_builders_overview.html"><span class="std std-doc">Feature Builders Overview</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/block_builder.html"><span class="std std-doc">Block Builder</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/cylinder_builder.html"><span class="std std-doc">Cylinder Builder</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/sphere_builder.html"><span class="std std-doc">Sphere Builder</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/extrude_builder.html"><span class="std std-doc">Extrude Builder</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/revolve_builder.html"><span class="std std-doc">Revolve Builder</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/boolean_builder.html"><span class="std std-doc">Boolean Builder</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/datum_builder.html"><span class="std std-doc">Datum Builders</span></a></p></li>
-<li><p><a class="reference internal" href="Getting%20Started/point_builder.html"><span class="std std-doc">Point Builder</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/feature_overview.html"><span class="std std-doc">Feature Overview</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/block_feature.html"><span class="std std-doc">Block Feature</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/cylinder_feature.html"><span class="std std-doc">Cylinder Feature</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/sphere_feature.html"><span class="std std-doc">Sphere Feature</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/extrude_feature.html"><span class="std std-doc">Extrude Feature</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/revolve_feature.html"><span class="std std-doc">Revolve Feature</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/boolean_feature.html"><span class="std std-doc">Boolean Feature</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/datum_features.html"><span class="std std-doc">Datum Features</span></a></p></li>
+<li><p><a class="reference internal" href="Getting%20Started/point_feature.html"><span class="std std-doc">Point Feature</span></a></p></li>
 </ul>
 </section>
 <section id="public-api-examples">
@@ -403,21 +403,21 @@
 </section>
 <section id="create-a-datum-axis">
 <h3>Create a Datum Axis<a class="headerlink" href="#create-a-datum-axis" title="Permalink to this heading">¶</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatumAxisBuilder</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatumAxisFeature</span>
 
-<span class="n">axis</span> <span class="o">=</span> <span class="n">DatumAxisBuilder</span><span class="o">.</span><span class="n">create_along_z_direction</span><span class="p">()</span>
+<span class="n">axis</span> <span class="o">=</span> <span class="n">DatumAxisFeature</span><span class="o">.</span><span class="n">create_along_z_direction</span><span class="p">()</span>
 <span class="n">feature</span> <span class="o">=</span> <span class="n">axis</span><span class="o">.</span><span class="n">commit_feature</span><span class="p">()</span>
 </pre></div>
 </div>
 </section>
 <section id="create-an-extrusion">
 <h3>Create an Extrusion<a class="headerlink" href="#create-an-extrusion" title="Permalink to this heading">¶</a></h3>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ExtrudeBuilder</span><span class="p">,</span> <span class="n">Part</span><span class="p">,</span> <span class="n">Vector3d</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ExtrudeFeature</span><span class="p">,</span> <span class="n">Part</span><span class="p">,</span> <span class="n">Vector3d</span>
 
 <span class="n">profiles</span> <span class="o">=</span> <span class="n">Part</span><span class="o">.</span><span class="n">get_curves</span><span class="p">(</span><span class="s2">&quot;PROFILE*&quot;</span><span class="p">)</span>
 
 <span class="n">feature</span> <span class="o">=</span> <span class="p">(</span>
-    <span class="n">ExtrudeBuilder</span><span class="o">.</span><span class="n">create_extrude</span><span class="p">(</span>
+    <span class="n">ExtrudeFeature</span><span class="o">.</span><span class="n">create_extrude</span><span class="p">(</span>
         <span class="n">profiles</span><span class="p">,</span>
         <span class="n">start_distance</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
         <span class="n">end_distance</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span>
@@ -477,14 +477,14 @@
         
         <div class="related-pages">
           
-          <a class="prev-page" href="Getting%20Started/point_builder.html">
+          <a class="prev-page" href="Getting%20Started/point_feature.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Point Builder</div>
+                <div class="title">Point Feature</div>
                 
               </div>
             </a>

@@ -16,17 +16,17 @@ var hierarchy =
     [ "nxopenkit.features.base_builder.BaseBuilder", "classnxopenkit_1_1features_1_1base__builder_1_1_base_builder.html", [
       [ "nxopenkit.features.builder.Builder", "classnxopenkit_1_1features_1_1builder_1_1_builder.html", [
         [ "nxopenkit.features.feature_builder.FeatureBuilder", "classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder.html", [
-          [ "nxopenkit.features.block_builder.BlockBuilder", "classnxopenkit_1_1features_1_1block__builder_1_1_block_builder.html", null ],
-          [ "nxopenkit.features.boolean_builder.BooleanBuilder", "classnxopenkit_1_1features_1_1boolean__builder_1_1_boolean_builder.html", null ],
-          [ "nxopenkit.features.composite_curve_builder.CompositeCurveBuilder", "classnxopenkit_1_1features_1_1composite__curve__builder_1_1_composite_curve_builder.html", null ],
-          [ "nxopenkit.features.cylinder_builder.CylinderBuilder", "classnxopenkit_1_1features_1_1cylinder__builder_1_1_cylinder_builder.html", null ],
-          [ "nxopenkit.features.datum_axis_builder.DatumAxisBuilder", "classnxopenkit_1_1features_1_1datum__axis__builder_1_1_datum_axis_builder.html", null ],
-          [ "nxopenkit.features.datum_csys_builder.DatumCsysBuilder", "classnxopenkit_1_1features_1_1datum__csys__builder_1_1_datum_csys_builder.html", null ],
-          [ "nxopenkit.features.datum_plane_builder.DatumPlaneBuilder", "classnxopenkit_1_1features_1_1datum__plane__builder_1_1_datum_plane_builder.html", null ],
-          [ "nxopenkit.features.extrude_builder.ExtrudeBuilder", "classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder.html", null ],
-          [ "nxopenkit.features.point_builder.PointBuilder", "classnxopenkit_1_1features_1_1point__builder_1_1_point_builder.html", null ],
-          [ "nxopenkit.features.revolve_builder.RevolveBuilder", "classnxopenkit_1_1features_1_1revolve__builder_1_1_revolve_builder.html", null ],
-          [ "nxopenkit.features.sphere_builder.SphereBuilder", "classnxopenkit_1_1features_1_1sphere__builder_1_1_sphere_builder.html", null ]
+          [ "nxopenkit.features.block_feature.BlockFeature", "classnxopenkit_1_1features_1_1block__feature_1_1_block_feature.html", null ],
+          [ "nxopenkit.features.boolean_feature.BooleanFeature", "classnxopenkit_1_1features_1_1boolean__feature_1_1_boolean_feature.html", null ],
+          [ "nxopenkit.features.composite_curve_feature.CompositeCurveFeature", "classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature.html", null ],
+          [ "nxopenkit.features.cylinder_feature.CylinderFeature", "classnxopenkit_1_1features_1_1cylinder__feature_1_1_cylinder_feature.html", null ],
+          [ "nxopenkit.features.datum_axis_feature.DatumAxisFeature", "classnxopenkit_1_1features_1_1datum__axis__feature_1_1_datum_axis_feature.html", null ],
+          [ "nxopenkit.features.datum_csys_feature.DatumCsysFeature", "classnxopenkit_1_1features_1_1datum__csys__feature_1_1_datum_csys_feature.html", null ],
+          [ "nxopenkit.features.datum_plane_feature.DatumPlaneFeature", "classnxopenkit_1_1features_1_1datum__plane__feature_1_1_datum_plane_feature.html", null ],
+          [ "nxopenkit.features.extrude_feature.ExtrudeFeature", "classnxopenkit_1_1features_1_1extrude__feature_1_1_extrude_feature.html", null ],
+          [ "nxopenkit.features.point_feature.PointFeature", "classnxopenkit_1_1features_1_1point__feature_1_1_point_feature.html", null ],
+          [ "nxopenkit.features.revolve_feature.RevolveFeature", "classnxopenkit_1_1features_1_1revolve__feature_1_1_revolve_feature.html", null ],
+          [ "nxopenkit.features.sphere_feature.SphereFeature", "classnxopenkit_1_1features_1_1sphere__feature_1_1_sphere_feature.html", null ]
         ] ]
       ] ]
     ] ],

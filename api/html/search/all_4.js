@@ -1,19 +1,19 @@
 var searchData=
 [
   ['datum_5faxis_2epy_0',['datum_axis.py',['../datum__axis_8py.html',1,'']]],
-  ['datum_5faxis_5fbuilder_2epy_1',['datum_axis_builder.py',['../datum__axis__builder_8py.html',1,'']]],
-  ['datum_5fcsys_5fbuilder_2epy_2',['datum_csys_builder.py',['../datum__csys__builder_8py.html',1,'']]],
+  ['datum_5faxis_5ffeature_2epy_1',['datum_axis_feature.py',['../datum__axis__feature_8py.html',1,'']]],
+  ['datum_5fcsys_5ffeature_2epy_2',['datum_csys_feature.py',['../datum__csys__feature_8py.html',1,'']]],
   ['datum_5fplane_2epy_3',['datum_plane.py',['../datum__plane_8py.html',1,'']]],
-  ['datum_5fplane_5fbuilder_2epy_4',['datum_plane_builder.py',['../datum__plane__builder_8py.html',1,'']]],
+  ['datum_5fplane_5ffeature_2epy_4',['datum_plane_feature.py',['../datum__plane__feature_8py.html',1,'']]],
   ['datumaxis_5',['DatumAxis',['../classnxopenkit_1_1core_1_1datum__axis_1_1_datum_axis.html',1,'nxopenkit::core::datum_axis']]],
-  ['datumaxisbuilder_6',['DatumAxisBuilder',['../classnxopenkit_1_1features_1_1datum__axis__builder_1_1_datum_axis_builder.html',1,'nxopenkit::features::datum_axis_builder']]],
-  ['datumcsysbuilder_7',['DatumCsysBuilder',['../classnxopenkit_1_1features_1_1datum__csys__builder_1_1_datum_csys_builder.html',1,'nxopenkit::features::datum_csys_builder']]],
+  ['datumaxisfeature_6',['DatumAxisFeature',['../classnxopenkit_1_1features_1_1datum__axis__feature_1_1_datum_axis_feature.html',1,'nxopenkit::features::datum_axis_feature']]],
+  ['datumcsysfeature_7',['DatumCsysFeature',['../classnxopenkit_1_1features_1_1datum__csys__feature_1_1_datum_csys_feature.html',1,'nxopenkit::features::datum_csys_feature']]],
   ['datumplane_8',['DatumPlane',['../classnxopenkit_1_1core_1_1datum__plane_1_1_datum_plane.html',1,'nxopenkit::core::datum_plane']]],
-  ['datumplanebuilder_9',['DatumPlaneBuilder',['../classnxopenkit_1_1features_1_1datum__plane__builder_1_1_datum_plane_builder.html',1,'nxopenkit::features::datum_plane_builder']]],
+  ['datumplanefeature_9',['DatumPlaneFeature',['../classnxopenkit_1_1features_1_1datum__plane__feature_1_1_datum_plane_feature.html',1,'nxopenkit::features::datum_plane_feature']]],
   ['delete_5fobject_10',['delete_object',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#ae45eab01cfd49adafab64c57c09d10f4',1,'nxopenkit::core::uf_manager::UFManager']]],
-  ['diameter_11',['diameter',['../classnxopenkit_1_1features_1_1cylinder__builder_1_1_cylinder_builder.html#ae250ae98534c48e47fd00c212a9a4547',1,'nxopenkit.features.cylinder_builder.CylinderBuilder.diameter'],['../classnxopenkit_1_1features_1_1sphere__builder_1_1_sphere_builder.html#ac1e51f40199c7c72324c6cda654ff8b4',1,'nxopenkit.features.sphere_builder.SphereBuilder.diameter']]],
+  ['diameter_11',['diameter',['../classnxopenkit_1_1features_1_1cylinder__feature_1_1_cylinder_feature.html#a916e02a2fe5d2c52946ef5d62c7e16e3',1,'nxopenkit.features.cylinder_feature.CylinderFeature.diameter'],['../classnxopenkit_1_1features_1_1sphere__feature_1_1_sphere_feature.html#ae125ed00933d3e9970a3845d0b9530b6',1,'nxopenkit.features.sphere_feature.SphereFeature.diameter']]],
   ['direction_12',['Direction',['../classnxopenkit_1_1core_1_1direction_1_1_direction.html',1,'nxopenkit::core::direction']]],
-  ['direction_13',['direction',['../classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder.html#a57addefdeb2bdc3318d3f09d50cdd116',1,'nxopenkit.features.extrude_builder.ExtrudeBuilder.direction'],['../classnxopenkit_1_1core_1_1datum__axis_1_1_datum_axis.html#a33a82dd4b2780ef637178114bb5e6c69',1,'nxopenkit.core.datum_axis.DatumAxis.direction()']]],
+  ['direction_13',['direction',['../classnxopenkit_1_1features_1_1extrude__feature_1_1_extrude_feature.html#a15a4d1395e69ed7cfcab9ee0a62c7469',1,'nxopenkit.features.extrude_feature.ExtrudeFeature.direction'],['../classnxopenkit_1_1core_1_1datum__axis_1_1_datum_axis.html#a33a82dd4b2780ef637178114bb5e6c69',1,'nxopenkit.core.datum_axis.DatumAxis.direction()']]],
   ['direction_2epy_14',['direction.py',['../direction_8py.html',1,'']]],
   ['displayable_5fobject_2epy_15',['displayable_object.py',['../displayable__object_8py.html',1,'']]],
   ['displayableobject_16',['DisplayableObject',['../classnxopenkit_1_1core_1_1displayable__object_1_1_displayable_object.html',1,'nxopenkit::core::displayable_object']]],
@@ -21,5 +21,5 @@ var searchData=
   ['distance_5ftolerance_18',['distance_tolerance',['../classnxopenkit_1_1features_1_1base__builder_1_1_base_builder.html#a01c0a13dc636e605abadcf7dacd143d2',1,'nxopenkit::features::base_builder::BaseBuilder']]],
   ['dot_19',['dot',['../classnxopenkit_1_1maths_1_1vector3d_1_1_vector3d.html#a4da2d8f653f73fbd9d8de9fe69dfb277',1,'nxopenkit::maths::vector3d::Vector3d']]],
   ['double_20',['Double',['../namespacenxopenkit_1_1core_1_1types.html#a6f290eda5cce43007db1c5d20579db23',1,'nxopenkit::core::types']]],
-  ['draft_21',['draft',['../classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder.html#a7bd97ea690b2ae2c5fd5b53e51e28207',1,'nxopenkit::features::extrude_builder::ExtrudeBuilder']]]
+  ['draft_21',['draft',['../classnxopenkit_1_1features_1_1extrude__feature_1_1_extrude_feature.html#a9402d35225463aea389705031774cb25',1,'nxopenkit::features::extrude_feature::ExtrudeFeature']]]
 ];

@@ -1,0 +1,294 @@
+\doxysection{nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature Class Reference}
+\hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{}\label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+
+
+Inheritance diagram for nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac14b75c4f0f6cb12e8b1ce9706c90575}{\+\_\+\+\_\+init\+\_\+\_}} (self, List\+[NXOpen.\+Selection\+Intent\+Rule]\+ section\+\_\+indent\+\_\+rules, \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1named__object_1_1_named_object}{Named\+Object}} seed\+\_\+object, Union\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1named__object_1_1_named_object}{Named\+Object}}, None]\+ start\+\_\+connector=None, Union\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1named__object_1_1_named_object}{Named\+Object}}, None]\+ end\+\_\+connector=None, \doxymbox{\hyperlink{classnxopenkit_1_1maths_1_1point3d_1_1_point3d}{Point3d}} help\+\_\+point=\doxymbox{\hyperlink{classnxopenkit_1_1maths_1_1point3d_1_1_point3d}{Point3d}}(0, 0, 0))
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a85dfb19de725c4fcf7f51c0104ae80b7}{settings}} (self, bool is\+\_\+associate=True, bool hide\+\_\+original=False, allow\+\_\+self\+\_\+intersection=False, bool use\+\_\+display\+\_\+properties\+\_\+of\+\_\+parent\+\_\+object=False)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a97db5600ac84cadc64eb43eadf0954a0}{advance\+\_\+curve\+\_\+fit}} (self, NXOpen.\+Geometric\+Utilities.\+Curve\+Fit\+Data.\+Join join\+\_\+method=NXOpen.\+Geometric\+Utilities.\+Curve\+Fit\+Data.\+Join.\+No, NXOpen.\+Geometric\+Utilities.\+Curve\+Fit\+Data.\+Method method=NXOpen.\+Geometric\+Utilities.\+Curve\+Fit\+Data.\+Method.\+Degree\+And\+Tolerance, float tolerance=0.\+001, int degree=3, int mininum\+\_\+degree=3, int maximum\+\_\+degree=6, int segments=3, int max\+\_\+segements=6)
+\item 
+NXOpen.\+Features.\+Composite\+Curve\+Builder \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac7f908dd4bf78e4191e00adf39b474ed}{nx\+\_\+builder}} (self)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a57433b54504ff437e3edbfaeed267278}{create\+\_\+by\+\_\+curves}} (cls, Union\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1icurve_1_1_i_curve}{ICurve}}, Sequence\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1icurve_1_1_i_curve}{ICurve}}]\+]\+ curves\+\_\+edges)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a88a55db5952e0b151492acefcddce9c4}{create\+\_\+by\+\_\+connected\+\_\+curves}} (cls, \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1curve_1_1_curve}{Curve}} curve)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a2587d06a4c186c5c802f77304578c893}{create\+\_\+by\+\_\+tangent\+\_\+curves}} (cls, \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1curve_1_1_curve}{Curve}} seed\+\_\+curve)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a75cd8b2488d9de7a322812bad60b9e3a}{create\+\_\+by\+\_\+connected\+\_\+edges}} (cls, \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1edge_1_1_edge}{Edge}} curve, float gap\+\_\+tolerance=0.\+001)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ad46c0cb5a2f29055accddfdc5727f24b}{create\+\_\+by\+\_\+tangent\+\_\+edges}} (cls, \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1edge_1_1_edge}{Edge}} seed\+\_\+edge, Optional\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1edge_1_1_edge}{Edge}}]\+ end\+\_\+edge=None, bool is\+\_\+from\+\_\+seed\+\_\+start=False, float angle\+\_\+tolerance=0.\+5)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder}{nxopenkit.\+features.\+feature\+\_\+builder.\+Feature\+Builder}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder_a1834f636003e4a5639926428dd7e05e4}{\+\_\+\+\_\+init\+\_\+\_}} (self)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1feature_1_1_feature}{Feature}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder_adc0f6d68108fd2db81f24f8478535e5e}{commit\+\_\+feature}} (self)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1builder_1_1_builder}{nxopenkit.\+features.\+builder.\+Builder}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1builder_1_1_builder_a41da2c53e7bc4960509bc450a784d920}{\+\_\+\+\_\+init\+\_\+\_}} (self)
+\item 
+List\+[NXOpen.\+NXObject] \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1builder_1_1_builder_a14921fbd6661388180a060025573c032}{commit}} (self)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder}{nxopenkit.\+features.\+base\+\_\+builder.\+Base\+Builder}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a19e291b7cac9f123265ef372185b3276}{\+\_\+\+\_\+init\+\_\+\_}} (self)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_aad2497ff8c5baf693e622bb737a950c9}{\+\_\+comp\+\_\+bld}} = work\+\_\+part.\+Features.\+Create\+Composite\+Curve\+Builder(NXOpen.\+Features.\+Feature.\+Null)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder}{nxopenkit.\+features.\+feature\+\_\+builder.\+Feature\+Builder}}}
+\begin{DoxyCompactItemize}
+\item 
+NXOpen.\+Features.\+Feature\+Builder \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder_a3f0906c611e05b6218323c1917693f3a}{feature\+\_\+builder}} = None
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder}{nxopenkit.\+features.\+base\+\_\+builder.\+Base\+Builder}}}
+\begin{DoxyCompactItemize}
+\item 
+NXOpen.\+Session \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a86e5ed4f14ff02838ed691dcfad01455}{session}} = \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part_a2a10201a310a4447dc86abcd500c5132}{Part.\+session}}()
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part}{Part}} \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a4f32bfc7b17a79a88cbe4563d1985ef3}{work\+\_\+part}} = \doxymbox{\hyperlink{classnxopenkit_1_1core_1_1part_1_1_part_a79c794302e0add4dd4e90ec782f4036a}{Part.\+work\+\_\+part}}()
+\item 
+NXOpen.\+Builder \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_adf7c26c20d7fe0b811ebf243a79c6449}{builder}} = None
+\item 
+int \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_ab41191bd54c865324f5e6b7eed079d3f}{undo\+\_\+mark\+\_\+id}} = None
+\item 
+str \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a9cfbcd8653321ee2ea97da977a25aad8}{undo\+\_\+mark\+\_\+name}} = "{}"{}
+\item 
+float \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a01c0a13dc636e605abadcf7dacd143d2}{distance\+\_\+tolerance}} = self.\+work\+\_\+part.\+to\+\_\+nx.\+Preferences.\+Modeling.\+Distance\+Tolerance\+Data
+\item 
+float \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a29db4474e89ee010a187bfc485505ca5}{chaining\+\_\+tolerance}} = 0.\+95\texorpdfstring{$\ast$}{*}self.\+distance\+\_\+tolerance
+\item 
+float \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a1ac229acdae09e869ac006fc8d7a75b3}{angle\+\_\+tolerance}} = self.\+work\+\_\+part.\+to\+\_\+nx.\+Preferences.\+Modeling.\+Angle\+Tolerance\+Data
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions inherited from \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder}{nxopenkit.\+features.\+base\+\_\+builder.\+Base\+Builder}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a53636559a5a898c910c0719ccd0ca39e}{\+\_\+destroy}} (self)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a90997bdb4a75fd0bb2a2428f24182b4f}{\+\_\+set\+\_\+undo\+\_\+mark}} (self)
+\item 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a3929990ffe572d43989cc7c466d8d1fc}{\+\_\+undo\+\_\+mark}} (self)
+\item 
+None \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1base__builder_1_1_base_builder_a4f2ce6c4def9674082c04b47a6138c82}{\+\_\+validate\+\_\+tolerance}} (self, float tolerance)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\begin{DoxyVerb}Create and configure a composite curve feature.
+
+A composite curve combines curves or edges selected by selection-intent rules
+into a single NX feature. Builder operations support associativity, original
+object display, self-intersection handling, and advanced curve fitting.
+\end{DoxyVerb}
+ 
+
+\label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_doc-constructors}
+\Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac14b75c4f0f6cb12e8b1ce9706c90575}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!\_\_init\_\_@{\_\_init\_\_}}
+\index{\_\_init\_\_@{\_\_init\_\_}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{\_\_init\_\_()}{\_\_init\_\_()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac14b75c4f0f6cb12e8b1ce9706c90575} 
+nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+\_\+\+\_\+init\+\_\+\_ (\begin{DoxyParamCaption}\item[{}]{self}{, }\item[{List\+[NXOpen.\+Selection\+Intent\+Rule]}]{section\+\_\+indent\+\_\+rules}{, }\item[{\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1named__object_1_1_named_object}{Named\+Object}}}]{seed\+\_\+object}{, }\item[{Union\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1named__object_1_1_named_object}{Named\+Object}}, None]\+ }]{start\+\_\+connector}{ = {\ttfamily None}, }\item[{Union\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1named__object_1_1_named_object}{Named\+Object}}, None]\+ }]{end\+\_\+connector}{ = {\ttfamily None}, }\item[{\doxymbox{\hyperlink{classnxopenkit_1_1maths_1_1point3d_1_1_point3d}{Point3d}} }]{help\+\_\+point}{ = {\ttfamily \doxymbox{\hyperlink{classnxopenkit_1_1maths_1_1point3d_1_1_point3d}{Point3d}}(0,~0,~0)}}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Initialize a composite curve builder.
+
+Args:
+    section_indent_rules: Selection-intent rules defining the curves to join.
+    seed_object: Object used to seed the composite curve section.
+    start_connector: Optional starting connector for the section.
+    end_connector: Optional ending connector for the section.
+    help_point: Point used to help resolve section selection ambiguity.
+
+Returns:
+    None: The composite curve builder is initialized.
+\end{DoxyVerb}
+ Here is the call graph for this function:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac14b75c4f0f6cb12e8b1ce9706c90575_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=273pt]{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac14b75c4f0f6cb12e8b1ce9706c90575_icgraph}
+\end{center}
+\end{figure}
+
+
+\label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_doc-func-members}
+\Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a97db5600ac84cadc64eb43eadf0954a0}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!advance\_curve\_fit@{advance\_curve\_fit}}
+\index{advance\_curve\_fit@{advance\_curve\_fit}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{advance\_curve\_fit()}{advance\_curve\_fit()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a97db5600ac84cadc64eb43eadf0954a0} 
+ \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}}  nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+advance\+\_\+curve\+\_\+fit (\begin{DoxyParamCaption}\item[{}]{self}{, }\item[{NXOpen.\+Geometric\+Utilities.\+Curve\+Fit\+Data.\+Join }]{join\+\_\+method}{ = {\ttfamily NXOpen.GeometricUtilities.CurveFitData.Join.No}, }\item[{NXOpen.\+Geometric\+Utilities.\+Curve\+Fit\+Data.\+Method }]{method}{ = {\ttfamily NXOpen.GeometricUtilities.CurveFitData.Method.DegreeAndTolerance}, }\item[{float }]{tolerance}{ = {\ttfamily 0.001}, }\item[{int }]{degree}{ = {\ttfamily 3}, }\item[{int }]{mininum\+\_\+degree}{ = {\ttfamily 3}, }\item[{int }]{maximum\+\_\+degree}{ = {\ttfamily 6}, }\item[{int }]{segments}{ = {\ttfamily 3}, }\item[{int }]{max\+\_\+segements}{ = {\ttfamily 6}}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Configure advanced curve fitting for the composite curve.
+
+Args:
+    join_method (NXOpen.GeometricUtilities.CurveFitData.Join, optional):
+        Curve join behavior. Defaults to no joining.
+    method (NXOpen.GeometricUtilities.CurveFitData.Method, optional):
+        Curve-fitting method. Defaults to degree-and-tolerance fitting.
+    tolerance (float, optional): Maximum fitting tolerance. Defaults to 0.001.
+    degree (int, optional): Initial fitting degree. Defaults to 3.
+    mininum_degree (int, optional): Minimum allowed fitting degree.
+        Defaults to 3.
+    maximum_degree (int, optional): Maximum allowed fitting degree.
+        Defaults to 6.
+    segments (int, optional): Initial number of fitting segments.
+        Defaults to 3.
+    max_segements (int, optional): Maximum number of fitting segments.
+        Defaults to 6.
+
+Returns:
+    CompositeCurveFeature: This builder for method chaining.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a88a55db5952e0b151492acefcddce9c4}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!create\_by\_connected\_curves@{create\_by\_connected\_curves}}
+\index{create\_by\_connected\_curves@{create\_by\_connected\_curves}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{create\_by\_connected\_curves()}{create\_by\_connected\_curves()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a88a55db5952e0b151492acefcddce9c4} 
+ \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}}  nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+create\+\_\+by\+\_\+connected\+\_\+curves (\begin{DoxyParamCaption}\item[{}]{cls}{, }\item[{\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1curve_1_1_curve}{Curve}}}]{curve}{}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Create a composite curve from curves connected to the seed curve.
+
+Args:
+    curve: Seed curve used to find connected curves.
+
+Returns:
+    A composite curve builder containing the connected curves.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a75cd8b2488d9de7a322812bad60b9e3a}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!create\_by\_connected\_edges@{create\_by\_connected\_edges}}
+\index{create\_by\_connected\_edges@{create\_by\_connected\_edges}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{create\_by\_connected\_edges()}{create\_by\_connected\_edges()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a75cd8b2488d9de7a322812bad60b9e3a} 
+\doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}}  nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+create\+\_\+by\+\_\+connected\+\_\+edges (\begin{DoxyParamCaption}\item[{}]{cls}{, }\item[{\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1edge_1_1_edge}{Edge}}}]{curve}{, }\item[{float }]{gap\+\_\+tolerance}{ = {\ttfamily 0.001}}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Create a composite curve from edges connected to a seed edge.
+
+Args:
+    curve: Seed edge used to find connected edges.
+    gap_tolerance: Maximum allowed gap between connected edges.
+
+Returns:
+    A composite curve builder containing the connected edges.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a57433b54504ff437e3edbfaeed267278}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!create\_by\_curves@{create\_by\_curves}}
+\index{create\_by\_curves@{create\_by\_curves}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{create\_by\_curves()}{create\_by\_curves()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a57433b54504ff437e3edbfaeed267278} 
+ \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+create\+\_\+by\+\_\+curves (\begin{DoxyParamCaption}\item[{}]{cls}{, }\item[{Union\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1icurve_1_1_i_curve}{ICurve}},Sequence\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1icurve_1_1_i_curve}{ICurve}}]\+]\+         }]{curves\+\_\+edges}{}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Create a composite curve from one curve or a sequence of curves.
+
+Args:
+    curves_edges: A single curve or an ordered sequence of curves.
+
+Returns:
+    A configured composite curve builder.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a2587d06a4c186c5c802f77304578c893}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!create\_by\_tangent\_curves@{create\_by\_tangent\_curves}}
+\index{create\_by\_tangent\_curves@{create\_by\_tangent\_curves}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{create\_by\_tangent\_curves()}{create\_by\_tangent\_curves()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a2587d06a4c186c5c802f77304578c893} 
+ \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}} nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+create\+\_\+by\+\_\+tangent\+\_\+curves (\begin{DoxyParamCaption}\item[{}]{cls}{, }\item[{\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1curve_1_1_curve}{Curve}}}]{seed\+\_\+curve}{}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Create a composite curve from curves tangent to the seed curve.
+
+Args:
+    seed_curve: Curve used to discover tangent curves.
+
+Returns:
+    A composite curve builder containing the tangent curves.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ad46c0cb5a2f29055accddfdc5727f24b}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!create\_by\_tangent\_edges@{create\_by\_tangent\_edges}}
+\index{create\_by\_tangent\_edges@{create\_by\_tangent\_edges}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{create\_by\_tangent\_edges()}{create\_by\_tangent\_edges()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ad46c0cb5a2f29055accddfdc5727f24b} 
+ \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}}  nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+create\+\_\+by\+\_\+tangent\+\_\+edges (\begin{DoxyParamCaption}\item[{}]{cls}{, }\item[{\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1edge_1_1_edge}{Edge}}}]{seed\+\_\+edge}{, }\item[{Optional\+[\doxymbox{\hyperlink{classnxopenkit_1_1core_1_1edge_1_1_edge}{Edge}}]\+ }]{end\+\_\+edge}{ = {\ttfamily None}, }\item[{bool }]{is\+\_\+from\+\_\+seed\+\_\+start}{ = {\ttfamily False}, }\item[{float }]{angle\+\_\+tolerance}{ = {\ttfamily 0.5}}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Create a composite curve from edges tangent to the seed edge.
+
+Args:
+    seed_edge: Edge from which the tangent-edge search starts.
+    end_edge: Optional edge that limits or terminates the search.
+    is_from_seed_start: Whether to begin tracing from the seed edge's start.
+    angle_tolerance: Maximum angle difference considered tangent, in degrees.
+
+Returns:
+    A composite curve builder containing the tangent edges.
+\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac7f908dd4bf78e4191e00adf39b474ed}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!nx\_builder@{nx\_builder}}
+\index{nx\_builder@{nx\_builder}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{nx\_builder()}{nx\_builder()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_ac7f908dd4bf78e4191e00adf39b474ed} 
+ NXOpen.\+Features.\+Composite\+Curve\+Builder nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+nx\+\_\+builder (\begin{DoxyParamCaption}\item[{}]{self}{}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Return the underlying NX composite curve builder.\end{DoxyVerb}
+ \Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a85dfb19de725c4fcf7f51c0104ae80b7}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!settings@{settings}}
+\index{settings@{settings}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{settings()}{settings()}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_a85dfb19de725c4fcf7f51c0104ae80b7} 
+ \doxymbox{\hyperlink{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature}{Composite\+Curve\+Feature}}  nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+settings (\begin{DoxyParamCaption}\item[{}]{self}{, }\item[{bool }]{is\+\_\+associate}{ = {\ttfamily True}, }\item[{bool }]{hide\+\_\+original}{ = {\ttfamily False}, }\item[{}]{allow\+\_\+self\+\_\+intersection}{ = {\ttfamily False}, }\item[{bool }]{use\+\_\+display\+\_\+properties\+\_\+of\+\_\+parent\+\_\+object}{ = {\ttfamily False}}\end{DoxyParamCaption})}
+
+\begin{DoxyVerb}Configure associativity, visibility, and display properties.
+
+Args:
+    is_associate: Whether the resulting composite curve is associative.
+    hide_original: Whether to hide the source curves or edges.
+    allow_self_intersection: Whether self-intersecting curves are allowed.
+    use_display_properties_of_parent_object: Whether to inherit display properties
+        from the parent object.
+
+Returns:
+    This composite curve builder for method chaining.
+\end{DoxyVerb}
+ 
+
+\label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_doc-variable-members}
+\Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_aad2497ff8c5baf693e622bb737a950c9}\index{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}!\_comp\_bld@{\_comp\_bld}}
+\index{\_comp\_bld@{\_comp\_bld}!nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature@{nxopenkit.features.composite\_curve\_feature.CompositeCurveFeature}}
+\doxysubsubsection{\texorpdfstring{\_comp\_bld}{\_comp\_bld}}
+{\footnotesize\ttfamily \label{classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature_aad2497ff8c5baf693e622bb737a950c9} 
+nxopenkit.\+features.\+composite\+\_\+curve\+\_\+feature.\+Composite\+Curve\+Feature.\+\_\+comp\+\_\+bld = work\+\_\+part.\+Features.\+Create\+Composite\+Curve\+Builder(NXOpen.\+Features.\+Feature.\+Null)\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+The documentation for this class was generated from the following file:\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+D/\+\+Shashi/\+nx-\/toolkit/\+src/\+nxopenkit/\+features/\doxymbox{\hyperlink{composite__curve__feature_8py}{composite\+\_\+curve\+\_\+feature.\+py}}\end{DoxyCompactItemize}

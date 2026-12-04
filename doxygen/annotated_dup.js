@@ -90,44 +90,44 @@ var annotated_dup =
         [ "base_builder", "namespacenxopenkit_1_1features_1_1base__builder.html", [
           [ "BaseBuilder", "classnxopenkit_1_1features_1_1base__builder_1_1_base_builder.html", "classnxopenkit_1_1features_1_1base__builder_1_1_base_builder" ]
         ] ],
-        [ "block_builder", "namespacenxopenkit_1_1features_1_1block__builder.html", [
-          [ "BlockBuilder", "classnxopenkit_1_1features_1_1block__builder_1_1_block_builder.html", "classnxopenkit_1_1features_1_1block__builder_1_1_block_builder" ]
+        [ "block_feature", "namespacenxopenkit_1_1features_1_1block__feature.html", [
+          [ "BlockFeature", "classnxopenkit_1_1features_1_1block__feature_1_1_block_feature.html", "classnxopenkit_1_1features_1_1block__feature_1_1_block_feature" ]
         ] ],
-        [ "boolean_builder", "namespacenxopenkit_1_1features_1_1boolean__builder.html", [
-          [ "BooleanBuilder", "classnxopenkit_1_1features_1_1boolean__builder_1_1_boolean_builder.html", "classnxopenkit_1_1features_1_1boolean__builder_1_1_boolean_builder" ]
+        [ "boolean_feature", "namespacenxopenkit_1_1features_1_1boolean__feature.html", [
+          [ "BooleanFeature", "classnxopenkit_1_1features_1_1boolean__feature_1_1_boolean_feature.html", "classnxopenkit_1_1features_1_1boolean__feature_1_1_boolean_feature" ]
         ] ],
         [ "builder", "namespacenxopenkit_1_1features_1_1builder.html", [
           [ "Builder", "classnxopenkit_1_1features_1_1builder_1_1_builder.html", "classnxopenkit_1_1features_1_1builder_1_1_builder" ]
         ] ],
-        [ "composite_curve_builder", "namespacenxopenkit_1_1features_1_1composite__curve__builder.html", [
-          [ "CompositeCurveBuilder", "classnxopenkit_1_1features_1_1composite__curve__builder_1_1_composite_curve_builder.html", "classnxopenkit_1_1features_1_1composite__curve__builder_1_1_composite_curve_builder" ]
+        [ "composite_curve_feature", "namespacenxopenkit_1_1features_1_1composite__curve__feature.html", [
+          [ "CompositeCurveFeature", "classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature.html", "classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature" ]
         ] ],
-        [ "cylinder_builder", "namespacenxopenkit_1_1features_1_1cylinder__builder.html", [
-          [ "CylinderBuilder", "classnxopenkit_1_1features_1_1cylinder__builder_1_1_cylinder_builder.html", "classnxopenkit_1_1features_1_1cylinder__builder_1_1_cylinder_builder" ]
+        [ "cylinder_feature", "namespacenxopenkit_1_1features_1_1cylinder__feature.html", [
+          [ "CylinderFeature", "classnxopenkit_1_1features_1_1cylinder__feature_1_1_cylinder_feature.html", "classnxopenkit_1_1features_1_1cylinder__feature_1_1_cylinder_feature" ]
         ] ],
-        [ "datum_axis_builder", "namespacenxopenkit_1_1features_1_1datum__axis__builder.html", [
-          [ "DatumAxisBuilder", "classnxopenkit_1_1features_1_1datum__axis__builder_1_1_datum_axis_builder.html", "classnxopenkit_1_1features_1_1datum__axis__builder_1_1_datum_axis_builder" ]
+        [ "datum_axis_feature", "namespacenxopenkit_1_1features_1_1datum__axis__feature.html", [
+          [ "DatumAxisFeature", "classnxopenkit_1_1features_1_1datum__axis__feature_1_1_datum_axis_feature.html", "classnxopenkit_1_1features_1_1datum__axis__feature_1_1_datum_axis_feature" ]
         ] ],
-        [ "datum_csys_builder", "namespacenxopenkit_1_1features_1_1datum__csys__builder.html", [
-          [ "DatumCsysBuilder", "classnxopenkit_1_1features_1_1datum__csys__builder_1_1_datum_csys_builder.html", "classnxopenkit_1_1features_1_1datum__csys__builder_1_1_datum_csys_builder" ]
+        [ "datum_csys_feature", "namespacenxopenkit_1_1features_1_1datum__csys__feature.html", [
+          [ "DatumCsysFeature", "classnxopenkit_1_1features_1_1datum__csys__feature_1_1_datum_csys_feature.html", "classnxopenkit_1_1features_1_1datum__csys__feature_1_1_datum_csys_feature" ]
         ] ],
-        [ "datum_plane_builder", "namespacenxopenkit_1_1features_1_1datum__plane__builder.html", [
-          [ "DatumPlaneBuilder", "classnxopenkit_1_1features_1_1datum__plane__builder_1_1_datum_plane_builder.html", "classnxopenkit_1_1features_1_1datum__plane__builder_1_1_datum_plane_builder" ]
+        [ "datum_plane_feature", "namespacenxopenkit_1_1features_1_1datum__plane__feature.html", [
+          [ "DatumPlaneFeature", "classnxopenkit_1_1features_1_1datum__plane__feature_1_1_datum_plane_feature.html", "classnxopenkit_1_1features_1_1datum__plane__feature_1_1_datum_plane_feature" ]
         ] ],
-        [ "extrude_builder", "namespacenxopenkit_1_1features_1_1extrude__builder.html", [
-          [ "ExtrudeBuilder", "classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder.html", "classnxopenkit_1_1features_1_1extrude__builder_1_1_extrude_builder" ]
+        [ "extrude_feature", "namespacenxopenkit_1_1features_1_1extrude__feature.html", [
+          [ "ExtrudeFeature", "classnxopenkit_1_1features_1_1extrude__feature_1_1_extrude_feature.html", "classnxopenkit_1_1features_1_1extrude__feature_1_1_extrude_feature" ]
         ] ],
         [ "feature_builder", "namespacenxopenkit_1_1features_1_1feature__builder.html", [
           [ "FeatureBuilder", "classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder.html", "classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder" ]
         ] ],
-        [ "point_builder", "namespacenxopenkit_1_1features_1_1point__builder.html", [
-          [ "PointBuilder", "classnxopenkit_1_1features_1_1point__builder_1_1_point_builder.html", "classnxopenkit_1_1features_1_1point__builder_1_1_point_builder" ]
+        [ "point_feature", "namespacenxopenkit_1_1features_1_1point__feature.html", [
+          [ "PointFeature", "classnxopenkit_1_1features_1_1point__feature_1_1_point_feature.html", "classnxopenkit_1_1features_1_1point__feature_1_1_point_feature" ]
         ] ],
-        [ "revolve_builder", "namespacenxopenkit_1_1features_1_1revolve__builder.html", [
-          [ "RevolveBuilder", "classnxopenkit_1_1features_1_1revolve__builder_1_1_revolve_builder.html", "classnxopenkit_1_1features_1_1revolve__builder_1_1_revolve_builder" ]
+        [ "revolve_feature", "namespacenxopenkit_1_1features_1_1revolve__feature.html", [
+          [ "RevolveFeature", "classnxopenkit_1_1features_1_1revolve__feature_1_1_revolve_feature.html", "classnxopenkit_1_1features_1_1revolve__feature_1_1_revolve_feature" ]
         ] ],
-        [ "sphere_builder", "namespacenxopenkit_1_1features_1_1sphere__builder.html", [
-          [ "SphereBuilder", "classnxopenkit_1_1features_1_1sphere__builder_1_1_sphere_builder.html", "classnxopenkit_1_1features_1_1sphere__builder_1_1_sphere_builder" ]
+        [ "sphere_feature", "namespacenxopenkit_1_1features_1_1sphere__feature.html", [
+          [ "SphereFeature", "classnxopenkit_1_1features_1_1sphere__feature_1_1_sphere_feature.html", "classnxopenkit_1_1features_1_1sphere__feature_1_1_sphere_feature" ]
         ] ]
       ] ],
       [ "maths", "namespacenxopenkit_1_1maths.html", [

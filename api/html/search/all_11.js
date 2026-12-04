@@ -4,7 +4,7 @@ var searchData=
   ['tagged_5fobject_1',['tagged_object',['../classnxopenkit_1_1core_1_1named__object_1_1_named_object.html',1,'nxopenkit.core.named_object.NamedObject.tagged_object'],['../classnxopenkit_1_1core_1_1tagged__object_1_1_tagged_object.html#aa8f161ec1e2eb252c2a0c8efc00579a1',1,'nxopenkit.core.tagged_object.TaggedObject.tagged_object']]],
   ['tagged_5fobject_2epy_2',['tagged_object.py',['../tagged__object_8py.html',1,'']]],
   ['taggedobject_3',['TaggedObject',['../classnxopenkit_1_1core_1_1tagged__object_1_1_tagged_object.html',1,'nxopenkit::core::tagged_object']]],
-  ['target_5fbody_4',['target_body',['../classnxopenkit_1_1features_1_1boolean__builder_1_1_boolean_builder.html#a9b3cd9744f922ee2d0be00027ec481ea',1,'nxopenkit::features::boolean_builder::BooleanBuilder']]],
+  ['target_5fbody_4',['target_body',['../classnxopenkit_1_1features_1_1boolean__feature_1_1_boolean_feature.html#adcdf86d6f8dfc4aa36dd4894ed887c0f',1,'nxopenkit::features::boolean_feature::BooleanFeature']]],
   ['to_5farray_5',['to_array',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#aecf23e044716245f3dadfa6e2a26859b',1,'nxopenkit::maths::point3d::Point3d']]],
   ['to_5fdict_6',['to_dict',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#a8a021bb887b715ac82718bc769d1b26a',1,'nxopenkit::maths::point3d::Point3d']]],
   ['to_5flist_7',['to_list',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#acd45f391b9e233f7a62191c40ca85306',1,'nxopenkit::maths::point3d::Point3d']]],
@@ -13,8 +13,8 @@ var searchData=
   ['to_5fnx_5faxis_10',['to_nx_axis',['../namespacenxopenkit_1_1core_1_1__converters.html#a3f33699fae0f88b80d7eba5edcb25d60',1,'nxopenkit::core::_converters']]],
   ['to_5ftuple_11',['to_tuple',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#ac99708b507ecacfcc59ccd617351d527',1,'nxopenkit::maths::point3d::Point3d']]],
   ['to_5fvector_12',['to_vector',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#a3d25ff0b36fff3720d2eca308e1ed0f9',1,'nxopenkit::maths::point3d::Point3d']]],
-  ['tool_5fbodies_13',['tool_bodies',['../classnxopenkit_1_1features_1_1boolean__builder_1_1_boolean_builder.html#a5d12deb12e282ed5de11cbd9fcfab52a',1,'nxopenkit::features::boolean_builder::BooleanBuilder']]],
+  ['tool_5fbodies_13',['tool_bodies',['../classnxopenkit_1_1features_1_1boolean__feature_1_1_boolean_feature.html#a83334a800ec68f05932d92df7b156bdf',1,'nxopenkit::features::boolean_feature::BooleanFeature']]],
   ['translate_14',['translate',['../classnxopenkit_1_1maths_1_1point3d_1_1_point3d.html#a3154f3534f7d3a25dbdceca8f9b04077',1,'nxopenkit::maths::point3d::Point3d']]],
-  ['type_15',['type',['../classnxopenkit_1_1features_1_1block__builder_1_1_block_builder.html#aac9a6f24fa80de2e3e327f1ee91f18d1',1,'nxopenkit.features.block_builder.BlockBuilder.type'],['../classnxopenkit_1_1features_1_1cylinder__builder_1_1_cylinder_builder.html#ac31ff25da87882e647372e503adad095',1,'nxopenkit.features.cylinder_builder.CylinderBuilder.type'],['../classnxopenkit_1_1features_1_1sphere__builder_1_1_sphere_builder.html#aad68fa22b80c1d47b9844c380bb5444a',1,'nxopenkit.features.sphere_builder.SphereBuilder.type']]],
+  ['type_15',['type',['../classnxopenkit_1_1features_1_1block__feature_1_1_block_feature.html#af24560d6297ee0405507249bd5fe1f82',1,'nxopenkit.features.block_feature.BlockFeature.type'],['../classnxopenkit_1_1features_1_1cylinder__feature_1_1_cylinder_feature.html#a7c0634fe029114143e0a715884afbfcb',1,'nxopenkit.features.cylinder_feature.CylinderFeature.type'],['../classnxopenkit_1_1features_1_1sphere__feature_1_1_sphere_feature.html#ac20806bbfe3e25869676133ff48d1c84',1,'nxopenkit.features.sphere_feature.SphereFeature.type']]],
   ['types_2epy_16',['types.py',['../types_8py.html',1,'']]]
 ];

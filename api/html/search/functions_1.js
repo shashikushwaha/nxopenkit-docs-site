@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['advance_5fcurve_5ffit_0',['advance_curve_fit',['../classnxopenkit_1_1features_1_1composite__curve__builder_1_1_composite_curve_builder.html#a72d95bf918154304c3a2fdc4970a43ec',1,'nxopenkit::features::composite_curve_builder::CompositeCurveBuilder']]],
+  ['advance_5fcurve_5ffit_0',['advance_curve_fit',['../classnxopenkit_1_1features_1_1composite__curve__feature_1_1_composite_curve_feature.html#a97db5600ac84cadc64eb43eadf0954a0',1,'nxopenkit::features::composite_curve_feature::CompositeCurveFeature']]],
   ['angle_5fwith_1',['angle_with',['../classnxopenkit_1_1maths_1_1vector3d_1_1_vector3d.html#a765f606fa2100c57030e4b7d1ca66e7a',1,'nxopenkit::maths::vector3d::Vector3d']]],
   ['ask_5faligned_5fbounding_5fbox_2',['ask_aligned_bounding_box',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#ad2ef21f92a628129d6bb649a93fa4a29',1,'nxopenkit::core::uf_manager::UFManager']]],
   ['ask_5farc_5fdata_3',['ask_arc_data',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#ab7afff66e570383fea552977ddc91763',1,'nxopenkit::core::uf_manager::UFManager']]],
@@ -30,5 +30,5 @@ var searchData=
   ['ask_5fpoint_5fdata_27',['ask_point_data',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#a0bcc800b3dc49fd1b141fb0e1f23a659',1,'nxopenkit::core::uf_manager::UFManager']]],
   ['ask_5fwork_5fcoordinate_5fsystem_28',['ask_work_coordinate_system',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#a5a60099ab102dec8cdf50d57d3b6a096',1,'nxopenkit::core::uf_manager::UFManager']]],
   ['ask_5fwork_5fview_29',['ask_work_view',['../classnxopenkit_1_1core_1_1uf__manager_1_1_u_f_manager.html#a24adfaee1defb183028bfc89c8c7aada',1,'nxopenkit::core::uf_manager::UFManager']]],
-  ['axis_5forientation_30',['axis_orientation',['../classnxopenkit_1_1features_1_1datum__axis__builder_1_1_datum_axis_builder.html#af6e0fd695116e608d0b5060321813d1e',1,'nxopenkit::features::datum_axis_builder::DatumAxisBuilder']]]
+  ['axis_5forientation_30',['axis_orientation',['../classnxopenkit_1_1features_1_1datum__axis__feature_1_1_datum_axis_feature.html#ad024d90700452a2fbe7dfe0053d90b28',1,'nxopenkit::features::datum_axis_feature::DatumAxisFeature']]]
 ];

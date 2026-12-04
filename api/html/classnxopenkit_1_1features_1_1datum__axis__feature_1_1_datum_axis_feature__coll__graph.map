@@ -1,0 +1,17 @@
+<map id="nxopenkit.features.datum_axis_feature.DatumAxisFeature" name="nxopenkit.features.datum_axis_feature.DatumAxisFeature">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,1212,207,1548"/>
+<area shape="rect" id="Node000002" href="$classnxopenkit_1_1features_1_1feature__builder_1_1_feature_builder.html" title=" " alt="" coords="25,971,187,1077"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,1090,109,1212,104,1212,106,1095"/>
+<area shape="poly" id="edge8_Node000002_Node000002" title=" " alt="" coords="186,993,206,1003,214,1024,211,1037,204,1046,200,1044,206,1035,208,1024,202,1007,187,998"/>
+<area shape="rect" id="Node000003" href="$classnxopenkit_1_1features_1_1builder_1_1_builder.html" title=" " alt="" coords="178,597,341,704"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="232,720,130,972,125,970,233,715"/>
+<area shape="rect" id="Node000004" href="$classnxopenkit_1_1features_1_1base__builder_1_1_base_builder.html" title=" " alt="" coords="337,885,486,1163"/>
+<area shape="poly" id="edge7_Node000004_Node000003" title=" " alt="" coords="263,701,278,780,289,821,305,860,314,872,326,884,329,890,324,890,321,887,310,876,301,863,284,823,273,781,263,706"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="372,871,360,838,326,768,293,706,293,701,331,765,365,836,377,872"/>
+<area shape="rect" id="Node000005" href="$classnxopenkit_1_1core_1_1part_1_1_part.html" title=" " alt="" coords="366,488,516,813"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="429,810,426,870,421,868,427,815"/>
+<area shape="rect" id="Node000006" href="$classnxopenkit_1_1core_1_1named__object_1_1_named_object.html" title=" " alt="" coords="372,289,510,439"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="441,451,443,489,438,488,440,456"/>
+<area shape="rect" id="Node000007" href="$classnxopenkit_1_1core_1_1tagged__object_1_1_tagged_object.html" title=" " alt="" coords="372,5,510,240"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="441,252,443,290,438,289,440,257"/>
+</map>

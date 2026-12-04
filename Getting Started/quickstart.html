@@ -214,15 +214,15 @@
 <li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Quick Start</a></li>
 <li class="toctree-l1"><a class="reference internal" href="working_with_parts.html">Working with Parts</a></li>
 <li class="toctree-l1"><a class="reference internal" href="creating_geometry.html">Creating Geometry</a></li>
-<li class="toctree-l1"><a class="reference internal" href="feature_builders_overview.html">Feature Builders Overview</a></li>
-<li class="toctree-l1"><a class="reference internal" href="block_builder.html">Block Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="cylinder_builder.html">Cylinder Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="sphere_builder.html">Sphere Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="extrude_builder.html">Extrude Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="revolve_builder.html">Revolve Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="boolean_builder.html">Boolean Builder</a></li>
-<li class="toctree-l1"><a class="reference internal" href="datum_builder.html">Datum Builders</a></li>
-<li class="toctree-l1"><a class="reference internal" href="point_builder.html">Point Builder</a></li>
+<li class="toctree-l1"><a class="reference internal" href="feature_overview.html">Feature Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="block_feature.html">Block Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cylinder_feature.html">Cylinder Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sphere_feature.html">Sphere Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="extrude_feature.html">Extrude Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="revolve_feature.html">Revolve Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="boolean_feature.html">Boolean Feature</a></li>
+<li class="toctree-l1"><a class="reference internal" href="datum_features.html">Datum Features</a></li>
+<li class="toctree-l1"><a class="reference internal" href="point_feature.html">Point Feature</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Project Information</span></p>
 <ul>
@@ -390,10 +390,10 @@ pip<span class="w"> </span>install<span class="w"> </span>nxopenkit
 <section id="running-a-script">
 <h3>Running a Script<a class="headerlink" href="#running-a-script" title="Permalink to this heading">¶</a></h3>
 <p>Example:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">Part</span><span class="p">,</span> <span class="n">BlockBuilder</span><span class="p">,</span> <span class="n">Point</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">nxopenkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">Part</span><span class="p">,</span> <span class="n">BlockFeature</span><span class="p">,</span> <span class="n">Point</span>
 
 <span class="n">point1</span> <span class="o">=</span> <span class="n">Point</span><span class="o">.</span><span class="n">create_from_coordinates</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">40</span><span class="p">)</span>
-<span class="n">block_feat</span> <span class="o">=</span> <span class="n">BlockBuilder</span><span class="o">.</span><span class="n">create_by_origin_lengths</span><span class="p">(</span>
+<span class="n">block_feat</span> <span class="o">=</span> <span class="n">BlockFeature</span><span class="o">.</span><span class="n">create_by_origin_lengths</span><span class="p">(</span>
     <span class="n">point1</span><span class="p">,</span> 
     <span class="mi">10</span><span class="p">,</span> 
     <span class="mi">60</span><span class="p">,</span> 
@@ -511,8 +511,8 @@ pip<span class="w"> </span>install<span class="w"> </span>nxopenkit
 <ul class="simple">
 <li><p><a class="reference internal" href="working_with_parts.html"><span class="std std-doc">Working with Parts</span></a></p></li>
 <li><p><a class="reference internal" href="creating_geometry.html"><span class="std std-doc">Creating Geometry</span></a></p></li>
-<li><p><a class="reference internal" href="feature_builders_overview.html"><span class="std std-doc">Feature Builders Overview</span></a></p></li>
-<li><p><a class="reference internal" href="block_builder.html"><span class="std std-doc">Block Builder</span></a></p></li>
+<li><p><a class="reference internal" href="feature_overview.html"><span class="std std-doc">Feature Overview</span></a></p></li>
+<li><p><a class="reference internal" href="block_feature.html"><span class="std std-doc">Block Feature</span></a></p></li>
 </ul>
 </section>
 </section>
