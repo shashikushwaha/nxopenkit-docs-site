@@ -80,7 +80,7 @@ var NAVTREEINDEX3 =
 "hierarchy.html":[2,2],
 "icurve_8py.html":[3,0,0,0,0,19],
 "index.html":[],
-"index.html":[0],
+"index.html#autotoc_md0":[0],
 "index.html#autotoc_md1":[0,0],
 "index.html#autotoc_md2":[0,1],
 "isurface_8py.html":[3,0,0,0,0,20],
